@@ -1,0 +1,12 @@
+{
+  "name": "hello-world-app",
+  "version": "1.0.0",
+  "description": "A simple node.js hello world app",
+  "main": "node.js",
+"scripts": {
+    "start": "node node.js"
+  },
+  "keyword": [],
+  "author": "Maaz Ghufran",
+  "license": "ISC"
+}
